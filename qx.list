@@ -1,0 +1,23 @@
+# QuanX AdBlock Rules
+
+host-suffix, doubleclick.net, reject
+host-suffix, googleadservices.com, reject
+host-suffix, googlesyndication.com, reject
+host-suffix, adservice.google.com, reject
+
+host-suffix, ads-twitter.com, reject
+host-suffix, ads.linkedin.com, reject
+host-suffix, adcolony.com, reject
+host-suffix, applovin.com, reject
+host-suffix, unityads.unity3d.com, reject
+
+host-keyword, adservice, reject
+host-keyword, analytics, reject
+host-keyword, tracking, reject
+
+# bilibili广告
+host-suffix, data.bilibili.com, reject
+host-suffix, data.bilibili.com, reject
+host-suffix, interface.bilibili.com, reject
+host-suffix, miniapp.bilibili.com, reject
+host-suffix, data.bilibili.tv, reject
