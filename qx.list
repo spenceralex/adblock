@@ -21,3 +21,67 @@ host-suffix, data.bilibili.com, reject
 host-suffix, interface.bilibili.com, reject
 host-suffix, miniapp.bilibili.com, reject
 host-suffix, data.bilibili.tv, reject
+
+
+HOST-SUFFIX based privacy and ads blocking rules
+
+Tencent SDK / Tracking / Telemetry
+
+HOST-SUFFIX,mdt.qq.com,reject HOST-SUFFIX,beacon.qq.com,reject
+HOST-SUFFIX,tajs.qq.com,reject HOST-SUFFIX,rmonitor.qq.com,reject
+HOST-SUFFIX,galileotelemetry.tencent.com,reject
+HOST-SUFFIX,galileotelemetry.com,reject HOST-SUFFIX,trace.qq.com,reject
+
+Umeng Analytics / Push / Statistics
+
+HOST-SUFFIX,umeng.com,reject HOST-SUFFIX,umengcloud.com,reject
+HOST-SUFFIX,umsns.com,reject
+
+Alibaba / Taobao Tracking
+
+HOST-SUFFIX,mmstat.com,reject HOST-SUFFIX,ut.taobao.com,reject
+HOST-SUFFIX,h-adashx.ut.taobao.com,reject
+HOST-SUFFIX,adashx.m.taobao.com,reject
+HOST-SUFFIX,agoo-report.m.taobao.com,reject
+
+Google Advertising / Analytics
+
+HOST-SUFFIX,doubleclick.net,reject
+HOST-SUFFIX,googleadservices.com,reject
+HOST-SUFFIX,googlesyndication.com,reject
+HOST-SUFFIX,google-analytics.com,reject HOST-SUFFIX,adsense.com,reject
+
+Mobile Advertising SDK
+
+HOST-SUFFIX,toponad.com,reject HOST-SUFFIX,applovin.com,reject
+HOST-SUFFIX,adcolony.com,reject HOST-SUFFIX,chartboost.com,reject
+HOST-SUFFIX,vungle.com,reject HOST-SUFFIX,startappservice.com,reject
+
+User Behavior Analytics / Attribution
+
+HOST-SUFFIX,adjust.com,reject HOST-SUFFIX,appsflyer.com,reject
+HOST-SUFFIX,branch.io,reject HOST-SUFFIX,segment.io,reject
+HOST-SUFFIX,mixpanel.com,reject HOST-SUFFIX,amplitude.com,reject
+HOST-SUFFIX,talkingdata.com,reject HOST-SUFFIX,tingyun.com,reject
+HOST-SUFFIX,shumei.cn,reject HOST-SUFFIX,fraudmetrix.cn,reject
+
+Push / Notification Tracking
+
+HOST-SUFFIX,jpush.cn,reject HOST-SUFFIX,jiguang.cn,reject
+HOST-SUFFIX,getui.com,reject HOST-SUFFIX,igexin.com,reject
+
+JD / Alipay / Cloud Log Upload
+
+HOST-SUFFIX,log.aliyuncs.com,reject
+HOST-SUFFIX,loggw-ex.alipay.com,reject
+HOST-SUFFIX,jpushsc.m.jd.com,reject
+HOST-SUFFIX,anti-sdk-report.m.jd.com,reject
+HOST-SUFFIX,mllog.jd.com,reject
+
+Specific High Frequency Domains From Captured Logs
+
+HOST-SUFFIX,hq-tracking-zq.qq.com,reject 
+HOST-SUFFIX,oth.eve.mdt.qq.com,reject
+HOST-SUFFIX,oth.str.mdt.qq.com,reject 
+HOST-SUFFIX,cnlogs.umeng.com,reject
+
